@@ -21,6 +21,7 @@ A categorized list of essential tools for QA engineers involved in manual testin
 
 ## Automation Testing Tools
 
+- [Agent QA](https://github.com/vostride/agent-qa) – Natural-language web and mobile application testing through an npm CLI and MCP server.
 - [Selenium](https://www.selenium.dev) – Web automation framework supporting multiple browsers and languages.  
 - [Playwright](https://playwright.dev) – Modern Node.js-based automation tool with multi-browser support.  
 - [Cypress](https://www.cypress.io) – JavaScript-based front-end testing for modern web apps.  
