@@ -23,6 +23,7 @@ A categorized list of essential tools for QA engineers involved in manual testin
 
 - [Selenium](https://www.selenium.dev) – Web automation framework supporting multiple browsers and languages.  
 - [Playwright](https://playwright.dev) – Modern Node.js-based automation tool with multi-browser support.  
+- [Testence](https://github.com/kiselas/testence) – Python framework for checking browser actions against saved data with pytest and Playwright.
 - [Cypress](https://www.cypress.io) – JavaScript-based front-end testing for modern web apps.  
 - [TestComplete](https://smartbear.com/product/testcomplete/overview/) – Commercial automation tool supporting desktop, web, and mobile testing.  
 - [Appium](https://appium.io) – Open-source mobile automation for Android and iOS.  
